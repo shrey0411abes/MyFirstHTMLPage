@@ -1,0 +1,25 @@
+<!Doctype>
+<html>
+<head>
+<title> My first HYML page. </title>
+</head>
+<body>
+<h1>
+<p> Name - Shrey Kumar Gupta </p>
+<p> Father's name - Ranjeet Kumar Gupta </p>
+<p> Mother's name - Pappi Kumari </p>
+</h1>
+
+<h2> 
+<p> Branch - CSE </p>
+<p> Section- 27  </p>
+</h2>
+
+<h3>
+<p> Village- Bhikharipur </p>
+<p> Post- Anjorpur </p> 
+<p> Thana-Narhi </p>
+<p> District - Ballia </p>
+</h3>
+</body>
+</html>
